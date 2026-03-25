@@ -12,6 +12,23 @@ A feature-rich [Powerlevel10k](https://github.com/romkatv/powerlevel10k) zsh the
 - **Prompt Mode**: Transient (clean prompt after each command)
 - **Instant Prompt**: Enabled (verbose mode)
 
+## Color Palette
+
+The color scheme uses a soft, muted palette inspired by **Nord** and pastel themes:
+
+| Element | Colors | Notes |
+|---------|--------|-------|
+| OS Icon | Black on white | Clean contrast |
+| Directory | Soft blue (#6c7aeb) on light | Calm, readable |
+| Git Clean | Soft green (#4ade80) | Fresh, positive |
+| Git Modified | Soft yellow (#fbbf24) | Warning without being harsh |
+| Git Conflicts | Soft red (#f87171) | Attention-grabbing |
+| Prompt (success) | Soft green (#4ade80) | Clear success state |
+| Prompt (error) | Bright red (#f43f5e) | Clear error state |
+| Version managers | Muted blues, greens, purples | Language-specific pastels |
+
+**Color Philosophy**: The config favors muted, desaturated colors over harsh primaries. This makes the prompt visually comfortable for extended terminal sessions while maintaining clear semantic meaning. The palette pairs naturally with terminal themes like Nord, Tokyo Night, Catppuccin, and Gruvbox.
+
 ## Left Prompt Elements
 
 | Segment | Description |
